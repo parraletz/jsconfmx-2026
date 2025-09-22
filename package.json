@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json.schemastore.org/package.json",
+  "name": "langchain-devops-agent",
+  "version": "1.0.0",
+  "description": "LangChain.js DevOps Agent para automatización de pipelines y revisión de código",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "generate-pipeline": "node src/agents/pipelineGenerator.js",
+    "review-github": "node src/agents/githubReviewer.js",
+    "test": "node --test src/tests/*.test.js"
+  },
+  "keywords": [
+    "langchain",
+    "devops",
+    "github-actions",
+    "ai",
+    "automation",
+    "pipeline",
+    "code-review"
+  ],
+  "author": "JSConf MX 2026",
+  "license": "MIT",
+  "dependencies": {
+    "@langchain/core": "0.3.77",
+    "@langchain/openai": "0.6.13",
+    "@langchain/community": "0.3.0",
+    "langchain": "0.3.3",
+    "dotenv": "^16.4.5",
+    "yaml": "^2.4.5",
+    "fs-extra": "^11.2.0",
+    "chalk": "^5.3.0",
+    "inquirer": "^9.2.23",
+    "commander": "^12.1.0",
+    "axios": "^1.7.4",
+    "@octokit/rest": "^20.1.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "packageManager": "pnpm@10.17.0"
+}
